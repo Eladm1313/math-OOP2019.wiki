@@ -13,9 +13,9 @@ This course intends to teach the basics of object-oriented programming, through 
 Available [here](https://piazza.com/biu.ac.il/spring2019/88174/resources)
 
 ### Assignments
-* [Assignment 0](Assignment-0.md)
-* [Assignment 1](Assignment-1.md)
-* [Exercise 1](Exercise-1.md)
+* [[Assignment 0]]
+* [[Assignment 1]]
+* [[Exercise 1]]
 
 ### Working Enviroment
 
