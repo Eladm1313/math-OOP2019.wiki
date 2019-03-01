@@ -15,7 +15,6 @@ Available [here](https://piazza.com/biu.ac.il/spring2019/88174/resources)
 ### Assignments
 * [[Assignment 0]]
 * [[Assignment 1]]
-* [[Exercise 1]]
 
 ### Working Enviroment
 
