@@ -20,7 +20,7 @@ Please make sure to fix such errors *BEFORE* submitting the code.
 
 ### Using Checkstyle
 
-####intellij using
+#### intellij using
 
 1. Install the Checkstyle-IDEA plugin by going to File > Settings (Windows/Linux), or IntelliJ IDEA > Preferences…​ (macOS).
 Select Plugins, press Browse Repository, and find the plugin.
@@ -34,7 +34,7 @@ Restart the IDE to complete the installation.
 
 Now you can run the checkstyle from the intelij idea
 
-####shell using
+#### shell using
 Download the files:
 * [checkstyle-5.7-all.jar](data/checkstyle/checkstyle-5.7-all.jar) 
 * [biuoop.xml](data/checkstyle/biuoop.xml)
