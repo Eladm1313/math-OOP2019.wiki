@@ -1,19 +1,22 @@
 ## Introduction to Object Oriented Programming 2019
 ### Bar Ilan University
 
-**Instructor**: Dr. Yael Amsterdamer
+**Instructor**: Hemi Leibowitz
 
-**TAs**:<br> 
-Rachel Kerem<br>
-Ayal Klein<br>
-Roee Aharoni<br>
+**TA**:<br> 
+Elad Meged<br>
 
 ### About
 
 This course intends to teach the basics of object-oriented programming, through programming in the Java programming language.
 
 ### Course Material
-Available [here](https://piazza.com/biu.ac.il/spring2019/oop/resources)
+Available [here](https://piazza.com/biu.ac.il/spring2019/88174/resources)
+
+### Working Enviroment
+
+As we talked, you can choose any IDE that you want.
+The examples and the instructions will be given assuming you are working with makefile, but also intellij project submits are acceptable.
 
 ### Optional Reading
 

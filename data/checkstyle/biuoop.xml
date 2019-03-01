@@ -140,7 +140,7 @@
         <module name="IllegalInstantiation"/>
         <module name="InnerAssignment"/>
         <module name="MissingSwitchDefault"/>
-        <module name="RedundantThrows">
+        <!-- <module name="RedundantThrows"> -->
             <!-- Allow Runtime exceptions in throws -->
             <property name="allowUnchecked" value="true"/>
         </module>

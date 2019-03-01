@@ -3,6 +3,10 @@
 In this assignment you will write a few simple java programs in a procedural (**not** Object Oriented) style.
 The purpose of this assignment is to refresh your memory on the *Intro to CS* course material, and get you up to speed with the basic java syntax.
 
+####For intellij users####
+
+The following examples show the programs invocation with commandline args by using shell, if you want to run it from intellij search how to edit the configurations for the corresponding commandline args.
+
 ### Task 1: Factorial
 
 Write a program for calculating the factorial function. Your code should reside in a file named `Factorial.java`. The program will read a number `n` from the commandline, and will then calculate `n!` twice, once using a recursive definition, and once using an iterative procedure, and print out the result.
@@ -13,7 +17,6 @@ For example, invocation of your program should look like this:
 recursive: 120
 iterative: 120
 ```
-
 (lines starting with `>` are what you write to the shell, other lines are expected output).
 
 Your `main(String[] args)` method will read the input number from the `args` array and convert it from a string to an integer.  It will then call the two methods:
@@ -75,10 +78,10 @@ For sorting, you can use the [Bubble Sort](http://en.wikipedia.org/wiki/Bubble_s
 
 ## Submission Instructions
 
-Submit through the [Submission System](http://submit.cs.biu.ac.il)
+Submit through the [Lemida Moodle](https://lemida.biu.ac.il/course/view.php?id=44913)
 
 Please follow the general [[Submission Instructions]] for the course.
 
 Make sure your code follows the [[CodingStyle]].
 
-You may ask questions on [piazza](https://piazza.com/biu.ac.il/spring2019/oop/home)
+You may ask questions on [piazza](https://piazza.com/biu.ac.il/spring2019/88174/home)

@@ -5,7 +5,7 @@ You will not be graded for this assignment. However, we strongly suggest you sub
 
 ## Working Environment Guide
 
-We have prepared a [technical guide](https://docs.google.com/document/d/1fLAqWWa7ni83FEy5p4L1nuF2rQc2P_rKQxDB5_zO9M4/edit?usp=sharing) with general things you should probably know, especially when working from Windows. Have a look.
+We have prepared a [technical guide](matirials/Working_Environment_for_OOP_19.pdf) with general things you should probably know, especially when working from Windows. Have a look.
 
 ## Install Java
 
@@ -71,10 +71,10 @@ Hi
 
 ## Make sure you understand the Submission Instructions
 
-You will submit your assignments through the [Submission System](http://submit.cs.biu.ac.il)
+You will submit your assignments through the lemida moodle [Lemida Moodle](https://lemida.biu.ac.il/course/view.php?id=44913)
 
-Please read the general [[Submission Instructions]] for the course. You must follow these instructions for every assignment in this course.
+Please read the general [[Submission-Instructions]] for the course. You can follow these instructions for every assignment in this course.
 
 Read and follow the instructions in the [[CodingStyle]] page. 
 
-You may ask questions on [piazza](https://piazza.com/biu.ac.il/spring2019/oop/home).
+You may ask questions on [piazza](https://piazza.com/biu.ac.il/spring2019/88174/home).

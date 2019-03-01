@@ -1,9 +1,16 @@
 **These instructions are required for ALL the code you submit**
 
-Please follow them completely, or we will not be able to grade you code, and you will receive a 0 grade for the assignment.
+Please follow them completely, or we will not be able to grade you code.
 
-* Use the [submit](http://submit.cs.biu.ac.il/) system.
+* Use the [lemida moodle](https://lemida.biu.ac.il/course/view.php?id=44913) system.
 * All your code should reside in a single `.zip` file named `assN.zip` where `N` is the assignment number.
+
+##intellij submit##
+
+You can submit the project as zip file according the above instructions.
+
+##make file submit##
+
 * When the zip file is extracted, it should create a directory called `src`. All your other code should reside under the `src` directory. You can create other directories if you want.
 * The main level of your zip (one above the `src` directory) should include a `makefile` with at least two targets:
    * `compile` will compile the code

@@ -5,7 +5,7 @@ When working on a large project, especially when the code is shared by many peop
 In this course, we require that you conform to the [coding conventions suggested by Sun](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf).
 All the code that you submit must conform to this coding style.
 
-**IF YOU SUBMIT CODE THST DO NOT FOLLOW THE GUIDELINES, YOUR ASSIGNMENT WILL NOT BE GRADED AND WILL RECEIVE A 0 GRADE**
+**YOU SHOULD FOLLOW THE GUIDELINES, CODINGSTYLE IS PART OF THE FULL SCORE**
 
 Note that some of the code we present in class, in the recitation session (tirgul) or in the assignment descriptions, do not follow these conventions.
 This is because our primary concern for this code is to be short, concise, and to fit on a small space.  However, whenever we distribute files, they will follow the conventions.
@@ -15,11 +15,26 @@ This is because our primary concern for this code is to be short, concise, and t
 In order to verify that your code follows the coding style, you can use the `checkstyle` software, with the [configuration](data/checkstyle/biuoop.xml) we provide.
 You can learn more about the checkstyle project [here](http://checkstyle.sourceforge.net/).
 
-We will run checktyle on all the code you submit. If the output of checkstyle indicate any deviation from the coding convention, you will get a 0 grade.
+We will run checktyle on all the code you submit.
 Please make sure to fix such errors *BEFORE* submitting the code.
 
 ### Using Checkstyle
 
+####intellij using####
+
+1. Install the Checkstyle-IDEA plugin by going to File > Settings (Windows/Linux), or IntelliJ IDEA > Preferences…​ (macOS).
+Select Plugins, press Browse Repository, and find the plugin.
+Restart the IDE to complete the installation.
+2. Click File > Settings…​ > Other Settings > Checkstyle
+3. Set Scan Scope to the desired scope
+4. Click the plus sign under Configuration File
+5. Select Use a local Checkstyle file and use the [biuoop.xml](data/checkstyle/biuoop.xml) file and 
+6. click Next -> Finish
+7. Mark Active for the newly imported check configuration
+
+Now you can run the checkstyle from the intelij idea
+
+####shell using####
 Download the files:
 * [checkstyle-5.7-all.jar](data/checkstyle/checkstyle-5.7-all.jar) 
 * [biuoop.xml](data/checkstyle/biuoop.xml)
