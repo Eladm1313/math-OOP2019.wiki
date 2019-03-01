@@ -3,10 +3,6 @@
 The goal of this assignment is to get you through the technical requirements of the assignments of this course.
 You will not be graded for this assignment. However, we strongly suggest you submit it, to verify that you have all prerequisite ready and you understand all submission instructions before you get into "real" assignments.  
 
-## Working Environment Guide
-
-We have prepared a [technical guide](matirials/Working_Environment_for_OOP_19.pdf) with general things you should probably know, especially when working from Windows. Have a look.
-
 ## Install Java
 
 Install the Java Development Kit. ([JDK](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html))

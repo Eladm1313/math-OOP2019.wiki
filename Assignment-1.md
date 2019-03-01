@@ -3,9 +3,9 @@
 In this assignment you will write a few simple java programs in a procedural (**not** Object Oriented) style.
 The purpose of this assignment is to refresh your memory on the *Intro to CS* course material, and get you up to speed with the basic java syntax.
 
-####For intellij users####
+#### For intellij users
 
-The following examples show the programs invocation with commandline args by using shell, if you want to run it from intellij search how to edit the configurations for the corresponding commandline args.
+The following examples show the programs invocation using shell commandline args, if you want to run it from intellij, search how to edit the configurations for the corresponding commandline args.
 
 ### Task 1: Factorial
 

@@ -5,11 +5,11 @@ Please follow them completely, or we will not be able to grade you code.
 * Use the [lemida moodle](https://lemida.biu.ac.il/course/view.php?id=44913) system.
 * All your code should reside in a single `.zip` file named `assN.zip` where `N` is the assignment number.
 
-##intellij submit##
+## intellij submission
 
 You can submit the project as zip file according the above instructions.
 
-##make file submit##
+## make file submission
 
 * When the zip file is extracted, it should create a directory called `src`. All your other code should reside under the `src` directory. You can create other directories if you want.
 * The main level of your zip (one above the `src` directory) should include a `makefile` with at least two targets:
