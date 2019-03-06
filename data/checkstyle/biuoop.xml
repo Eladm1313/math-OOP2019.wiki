@@ -142,8 +142,8 @@
         <module name="MissingSwitchDefault"/>
         <!-- <module name="RedundantThrows"> -->
             <!-- Allow Runtime exceptions in throws -->
-            <property name="allowUnchecked" value="true"/>
-        </module>
+            <!-- <property name="allowUnchecked" value="true"/> -->
+        <!-- </module> -->
         <module name="SimplifyBooleanExpression"/>
         <module name="SimplifyBooleanReturn"/>
 
