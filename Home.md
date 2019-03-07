@@ -15,11 +15,16 @@ Available [here](https://piazza.com/biu.ac.il/spring2019/88174/resources)
 ### Assignments
 * [[Assignment 0]]
 * [[Assignment 1]]
+* [[Assignment 2]]
 
 ### Working Enviroment
 
 As we talked, you can choose any IDE that you want.
 The examples and the instructions will be given assuming you are working with makefile, but also intellij project submits are acceptable.
+
+### Optional (Extra)
+
+* [[Optional Exercise 1]]
 
 ### Optional Reading
 
