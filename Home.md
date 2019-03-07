@@ -26,6 +26,9 @@ The examples and the instructions will be given assuming you are working with ma
 
 * [[Optional Exercise 1]]
 
+### Working Enviroment
+* [Working Environment](materials/Working_Environment_for_OOP_19.pdf)
+
 ### Optional Reading
 
 * [The Java Trail / Tutorials](http://docs.oracle.com/javase/tutorial/reallybigindex.html)
